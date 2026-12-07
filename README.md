@@ -31,14 +31,14 @@ Frontend Engineer with **4 years of professional experience** building productio
 </picture></a></h2>
 
 <p align="center">
-  <a href="https://mingle.pt"><img src="./assets/cards/mingle.webp" width="400" alt="Mingle: interactive platform for events, joined by QR code. React, TypeScript, Firebase, Node.js. mingle.pt, private code."></a>
-  <a href="https://kyuar.pt"><img src="./assets/cards/kyuar.webp" width="400" alt="Kyuar: QR ordering and payments for bars and restaurants. React, TypeScript, Tailwind, Firebase. kyuar.pt, private code."></a>
-  <a href="https://brun0sant0s.github.io/myCV/"><img src="./assets/cards/savespot.webp" width="400" alt="SaveSpot: booking app for barbers, salons and clinics. React Native, Expo, Firebase. Private code."></a>
-  <a href="https://brun0sant0s.github.io/myCV/"><img src="./assets/cards/pyro.webp" width="400" alt="Pyro Entertainment and SFX: website and backoffice for a pyrotechnics company. React, Tailwind, Firebase. Client project, private code."></a>
-  <a href="https://brun0sant0s.github.io/myCV/"><img src="./assets/cards/engi-studio.webp" width="400" alt="engi.studio: show-control panel for light, audio and video cues. React, Tailwind, Python, FastAPI. Client project, private code."></a>
-  <a href="https://github.com/Brun0Sant0s/OurUber"><img src="./assets/cards/ouruber-open.webp" width="400" alt="OurUber: ride-hailing app with client and driver modes. React Native, Expo, TypeScript, Firebase. Open source on GitHub."></a>
-  <a href="https://brun0sant0s.github.io/myCV/"><img src="./assets/cards/mycv.webp" width="400" alt="myCV: this portfolio, built to read like a code editor. React, Vite, Tailwind, Framer Motion. Live site, open source."></a>
-  <a href="https://brun0sant0s.github.io/myCV/"><img src="./assets/cards/all-projects.webp" width="400" alt="All projects, with their screens and features, on my portfolio."></a>
+  <a href="https://mingle.pt"><img src="./assets/showcase/mingle.webp" width="400" alt="Mingle: interactive platform for events, joined by QR code. React, TypeScript, Firebase, Node.js. mingle.pt, private code."></a>
+  <a href="https://kyuar.pt"><img src="./assets/showcase/kyuar.webp" width="400" alt="Kyuar: QR ordering and payments for bars and restaurants. React, TypeScript, Tailwind, Firebase. kyuar.pt, private code."></a>
+  <a href="https://brun0sant0s.github.io/myCV/"><img src="./assets/showcase/savespot.webp" width="400" alt="SaveSpot: booking app for barbers, salons and clinics. React Native, Expo, Firebase. Private code."></a>
+  <a href="https://brun0sant0s.github.io/myCV/"><img src="./assets/showcase/pyro.webp" width="400" alt="Pyro Entertainment and SFX: website and backoffice for a pyrotechnics company. React, Tailwind, Firebase. Client project, private code."></a>
+  <a href="https://brun0sant0s.github.io/myCV/"><img src="./assets/showcase/engi-studio.webp" width="400" alt="engi.studio: show-control panel for light, audio and video cues. React, Tailwind, Python, FastAPI. Client project, private code."></a>
+  <a href="https://github.com/Brun0Sant0s/OurUber"><img src="./assets/showcase/ouruber.webp" width="400" alt="OurUber: ride-hailing app with client and driver modes. React Native, Expo, TypeScript, Firebase. Open source on GitHub."></a>
+  <a href="https://brun0sant0s.github.io/myCV/"><img src="./assets/showcase/mycv.webp" width="400" alt="myCV: this portfolio, built to read like a code editor. React, Vite, Tailwind, Framer Motion. Live site, open source."></a>
+  <a href="https://brun0sant0s.github.io/myCV/"><img src="./assets/showcase/all-projects.webp" width="400" alt="All projects, with their screens and features, on my portfolio."></a>
 </p>
 
 <p align="center"><sub><a href="https://brun0sant0s.github.io/myCV/">Explore every project on my portfolio →</a> · <a href="https://github.com/Brun0Sant0s/myCV">Source code of myCV</a></sub></p>
