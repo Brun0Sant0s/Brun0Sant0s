@@ -9,22 +9,22 @@
 </p>
 
 <h2><a href="https://brun0sant0s.github.io/myCV/"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/headers/01-about-dark.svg">
-  <img src="./assets/headers/01-about-light.svg" width="100%" alt="01 About">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/headers/about-dark.svg">
+  <img src="./assets/headers/about-light.svg" width="100%" alt="01 About">
 </picture></a></h2>
 
 Frontend Engineer with **4 years of professional experience** building production interfaces, based in Porto, Portugal. I build digital products end to end with **React** and **TypeScript**, from the first idea to launch. **Open to new opportunities** as a Frontend Engineer.
 
 <h2><a href="https://brun0sant0s.github.io/myCV/"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/headers/02-stack-dark.svg">
-  <img src="./assets/headers/02-stack-light.svg" width="100%" alt="02 Tech stack">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/headers/stack-dark.svg">
+  <img src="./assets/headers/stack-light.svg" width="100%" alt="02 Tech stack">
 </picture></a></h2>
 
 <a href="https://brun0sant0s.github.io/myCV/"><img src="./assets/tech-stack.svg" width="100%" alt="Tech stack. Core: React, TypeScript, JavaScript. Also: React Native, Angular, Tailwind CSS, HTML5, CSS3, Node.js, Firebase, Expo, Figma, Git."></a>
 
 <h2><a href="https://brun0sant0s.github.io/myCV/"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/headers/03-projects-dark.svg">
-  <img src="./assets/headers/03-projects-light.svg" width="100%" alt="03 Projects">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/headers/projects-dark.svg">
+  <img src="./assets/headers/projects-light.svg" width="100%" alt="03 Projects">
 </picture></a></h2>
 
 <p align="center">
