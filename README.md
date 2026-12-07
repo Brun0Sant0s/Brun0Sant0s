@@ -1,8 +1,8 @@
 <!-- Visuals follow the design system of https://brun0sant0s.github.io/myCV/ · graphics in ./assets -->
 
 <p><a href="https://brun0sant0s.github.io/myCV/"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <img src="./assets/banner-light.svg" width="100%" alt="Bruno Santos, Frontend Engineer in Porto, Portugal">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/name-dark.svg">
+  <img src="./assets/name-light.svg" width="100%" alt="Bruno Santos, Frontend Engineer in Porto, Portugal">
 </picture></a></p>
 
 <p align="center">
