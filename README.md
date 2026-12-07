@@ -1,11 +1,11 @@
 <!-- Visuals follow the design system of https://brun0sant0s.github.io/myCV/ · graphics in ./assets -->
 
 <p><a href="https://brun0sant0s.github.io/myCV/"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/name-dark.svg">
-  <img src="./assets/name-light.svg" width="100%" alt="Bruno Santos, Frontend Engineer in Porto, Portugal">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/title-dark.svg">
+  <img src="./assets/title-light.svg" width="100%" alt="Bruno Santos, Frontend Engineer in Porto, Portugal">
 </picture></a></p>
 
-<p align="center">
+<p>
   <a href="https://brun0sant0s.github.io/myCV/"><img src="./assets/buttons/portfolio.svg" height="40" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/bruno-santos-a8560221a/"><img src="./assets/buttons/linkedin.svg" height="40" alt="LinkedIn"></a>
   <a href="https://brun0sant0s.github.io/myCV/documents/CV_BRUNO_EN.pdf"><img src="./assets/buttons/cv.svg" height="40" alt="Download CV (PDF)"></a>
