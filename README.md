@@ -45,7 +45,7 @@ Since 2021 I've also built my own products and client work, mostly with **React*
   <img src="./assets/headers/02-stack-light.svg" width="100%" alt="02 Tech stack">
 </picture></h2>
 
-<img src="./assets/tech-stack.svg" width="100%" alt="Tech stack. Core: React, TypeScript, JavaScript. Frontend: React Native, Angular, Tailwind CSS, HTML5, CSS3, jQuery, Expo. Programming languages: Java, Python, SQL. UI/UX and design: Figma, UI/UX design, prototyping, responsive design. Development tools: Git, GitHub, Vercel, AI-assisted development. Other technologies: Node.js, Firebase, REST APIs, FastAPI, Raspberry Pi, Agile and Scrum.">
+<img src="./assets/tech-stack.svg" width="100%" alt="Tech stack. Core: React, TypeScript, JavaScript. Frontend: React Native, Angular, Tailwind CSS, HTML5, CSS3, jQuery, Expo. Programming languages: Java, SQL. UI/UX and design: Figma, UI/UX design, prototyping, responsive design. Development tools: Git, GitHub, Vercel, AI-assisted development. Other technologies: Node.js, Firebase, REST APIs, FastAPI, Agile and Scrum.">
 
 <br><br>
 
@@ -54,7 +54,7 @@ Since 2021 I've also built my own products and client work, mostly with **React*
   <img src="./assets/headers/03-projects-light.svg" width="100%" alt="03 Projects">
 </picture></h2>
 
-Products and client work I designed and built, from idea to launch. The code of my products and client work is private, so here you'll find what they do and how they look.
+Products and client work I designed and built, from idea to launch. Most of the code is private, so here you'll find what each one does and how it looks; OurUber and myCV are open source.
 
 <br>
 
@@ -112,6 +112,57 @@ Kyuar is a QR ordering platform for bars and restaurants. Customers order and pa
 
 <br><br>
 
+<img src="./assets/projects/savespot.webp" width="100%" alt="SaveSpot: the client home, the business agenda and the client list on three phones">
+
+### SaveSpot
+
+**Booking app for beauty businesses** · 2022
+
+SaveSpot is a booking app for barbers, salons, clinics and studios. Businesses manage their whole day from the phone, and clients find a place and book in a few taps, for free.
+
+<sub>React Native · Expo · Firebase</sub>
+
+<details>
+<summary><b>Features</b></summary>
+
+- **Single agenda:** bookings from the app, a web page, Instagram and WhatsApp land in the same calendar, with no double bookings
+- **Team and clients:** roles and schedules per person, client history, notes and contact import
+- **Reminders and stats:** push reminders before each visit and a monthly view of bookings and revenue
+
+</details>
+
+<p>
+  <img src="./assets/buttons/private.svg" height="40" alt="Source code is private">
+</p>
+
+<br><br>
+
+<img src="./assets/projects/pyro.webp" width="100%" alt="Pyro Entertainment and SFX: a service page of the website in front of the portfolio">
+
+### Pyro Entertainment & SFX
+
+**Client website with a backoffice** · 2025 · Completed
+
+Pyro Entertainment & SFX is a pyrotechnics and special effects company, and this is the website I built for them. Visitors go from a service down to each effect, and the team keeps everything up to date in a backoffice, without touching code.
+
+<sub>React · Tailwind CSS · Firebase</sub>
+
+<details>
+<summary><b>Features</b></summary>
+
+- **Services in three levels:** from pyrotechnics or special effects down to each effect, with its own gallery and highlights
+- **Backoffice:** the team edits services, effects, photos and highlights behind a login with secure sessions
+- **Portfolio:** past shows filtered by type, from New Year's Eve in Porto to stage flames and CO2
+- **Three languages:** Portuguese, English and Spanish, picked from the browser
+
+</details>
+
+<p>
+  <img src="./assets/buttons/client.svg" height="40" alt="Client project, source code is private">
+</p>
+
+<br><br>
+
 <img src="./assets/projects/engi-studio.webp" width="100%" alt="engi.studio: the control panel dashboard in front of the events list">
 
 ### engi.studio
@@ -134,6 +185,32 @@ engi.studio is a live show engineering company, and this is the control panel I 
 
 <p>
   <img src="./assets/buttons/client.svg" height="40" alt="Client project, source code is private">
+</p>
+
+<br><br>
+
+<a href="https://github.com/Brun0Sant0s/OurUber"><img src="./assets/projects/ouruber.webp" width="100%" alt="OurUber: open requests for drivers, a ride request on the map and the trip history on three phones"></a>
+
+### OurUber
+
+**Ride-hailing app for clients and drivers** · 2026 · Completed
+
+OurUber is a ride-hailing app I designed and built end to end, where the same account can request rides or drive. Each ride goes from request to rating in real time, with a map, pickup time and a short window to accept the driver's offer.
+
+<sub>React Native · Expo · TypeScript · Firebase · Google Maps</sub>
+
+<details>
+<summary><b>Features</b></summary>
+
+- **Request:** origin and destination picked on the map, with the address filled in from the location
+- **Driver mode:** open requests nearby with the pickup time, and one tap to offer the ride
+- **Live ride:** the client has three minutes to accept the offer, then follows each step until both confirm the end
+- **Trips and ratings:** history by state, 1 to 5 star ratings and each driver's average on the profile
+
+</details>
+
+<p>
+  <a href="https://github.com/Brun0Sant0s/OurUber"><img src="./assets/buttons/source-code.svg" height="40" alt="OurUber source code on GitHub"></a>
 </p>
 
 <br><br>
@@ -161,18 +238,12 @@ The site this profile is built on. It reads like a code editor: every section is
 
 <p>
   <a href="https://brun0sant0s.github.io/myCV/"><img src="./assets/buttons/mycv-live.svg" height="40" alt="Visit the live site"></a>
-  <a href="https://github.com/Brun0Sant0s/myCV"><img src="./assets/buttons/mycv-code.svg" height="40" alt="Source code on GitHub"></a>
+  <a href="https://github.com/Brun0Sant0s/myCV"><img src="./assets/buttons/source-code.svg" height="40" alt="Source code on GitHub"></a>
 </p>
 
 <br><br>
 
-#### More work
-
-- **[OurUber](https://github.com/Brun0Sant0s/OurUber)** (2026): ride-hailing app with client and driver modes, live rides on a map and driver ratings.<br><sub>React Native · Expo · TypeScript · Firebase · Google Maps</sub>
-- **Pyro Entertainment & SFX** (2025): website and backoffice for a pyrotechnics company, in three languages.<br><sub>React · Tailwind CSS · Firebase</sub>
-- **SaveSpot** (2022): booking app for barbers, salons, clinics and studios, taken from concept to launch.<br><sub>React Native · Expo · Firebase</sub>
-
-Every project, with its screens, is on the [portfolio](https://brun0sant0s.github.io/myCV/).
+Every project, with all its screens, is also on the [portfolio](https://brun0sant0s.github.io/myCV/).
 
 <br>
 
