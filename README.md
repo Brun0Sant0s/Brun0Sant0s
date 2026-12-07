@@ -33,7 +33,7 @@ Frontend Engineer with **4 years of professional experience** building productio
   <a href="https://brun0sant0s.github.io/myCV/"><img src="./assets/cards/savespot.webp" width="400" alt="SaveSpot: booking app for barbers, salons and clinics. React Native, Expo, Firebase. Private code."></a>
   <a href="https://brun0sant0s.github.io/myCV/"><img src="./assets/cards/pyro.webp" width="400" alt="Pyro Entertainment and SFX: website and backoffice for a pyrotechnics company. React, Tailwind, Firebase. Client project, private code."></a>
   <a href="https://brun0sant0s.github.io/myCV/"><img src="./assets/cards/engi-studio.webp" width="400" alt="engi.studio: show-control panel for light, audio and video cues. React, Tailwind, Python, FastAPI. Client project, private code."></a>
-  <a href="https://brun0sant0s.github.io/myCV/"><img src="./assets/cards/ouruber.webp" width="400" alt="OurUber: ride-hailing app with client and driver modes. React Native, Expo, TypeScript, Firebase. Private code."></a>
+  <a href="https://github.com/Brun0Sant0s/OurUber"><img src="./assets/cards/ouruber-open.webp" width="400" alt="OurUber: ride-hailing app with client and driver modes. React Native, Expo, TypeScript, Firebase. Open source on GitHub."></a>
   <a href="https://brun0sant0s.github.io/myCV/"><img src="./assets/cards/mycv.webp" width="400" alt="myCV: this portfolio, built to read like a code editor. React, Vite, Tailwind, Framer Motion. Live site, open source."></a>
   <a href="https://brun0sant0s.github.io/myCV/"><img src="./assets/cards/all-projects.webp" width="400" alt="All projects, with their screens and features, on my portfolio."></a>
 </p>
