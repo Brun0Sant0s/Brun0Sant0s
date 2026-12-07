@@ -8,24 +8,24 @@
   <a href="https://brun0sant0s.github.io/myCV/documents/CV_BRUNO_EN.pdf"><img src="./assets/buttons/cv.svg" height="40" alt="Download CV (PDF)"></a>
 </p>
 
-<h2><picture>
+<h2><a href="https://brun0sant0s.github.io/myCV/"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/headers/01-about-dark.svg">
-  <a href="https://brun0sant0s.github.io/myCV/"><img src="./assets/headers/01-about-light.svg" width="100%" alt="01 About"></a>
-</picture></h2>
+  <img src="./assets/headers/01-about-light.svg" width="100%" alt="01 About">
+</picture></a></h2>
 
 Frontend Engineer with **4 years of professional experience** building production interfaces, based in Porto, Portugal. I build digital products end to end with **React** and **TypeScript**, from the first idea to launch. **Open to new opportunities** as a Frontend Engineer.
 
-<h2><picture>
+<h2><a href="https://brun0sant0s.github.io/myCV/"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/headers/02-stack-dark.svg">
-  <a href="https://brun0sant0s.github.io/myCV/"><img src="./assets/headers/02-stack-light.svg" width="100%" alt="02 Tech stack"></a>
-</picture></h2>
+  <img src="./assets/headers/02-stack-light.svg" width="100%" alt="02 Tech stack">
+</picture></a></h2>
 
 <a href="https://brun0sant0s.github.io/myCV/"><img src="./assets/tech-stack.svg" width="100%" alt="Tech stack. Core: React, TypeScript, JavaScript. Also: React Native, Angular, Tailwind CSS, HTML5, CSS3, Node.js, Firebase, Expo, Figma, Git."></a>
 
-<h2><picture>
+<h2><a href="https://brun0sant0s.github.io/myCV/"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/headers/03-projects-dark.svg">
-  <a href="https://brun0sant0s.github.io/myCV/"><img src="./assets/headers/03-projects-light.svg" width="100%" alt="03 Projects"></a>
-</picture></h2>
+  <img src="./assets/headers/03-projects-light.svg" width="100%" alt="03 Projects">
+</picture></a></h2>
 
 <p align="center">
   <a href="https://mingle.pt"><img src="./assets/cards/mingle.webp" width="400" alt="Mingle: interactive platform for events, joined by QR code. React, TypeScript, Firebase, Node.js. mingle.pt, private code."></a>
